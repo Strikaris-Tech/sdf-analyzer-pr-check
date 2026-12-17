@@ -17,12 +17,12 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
-    "acorn": "^8.11.3",
+    "acorn": "^8.19.2",
     "acorn-walk": "^8.3.2",
     "xml2js": "^0.6.2"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.45.0"
+    "@vercel/ncc": "^0.45.1"
   },
   "repository": {
     "type": "git",
